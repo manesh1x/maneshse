@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Manesh Senthilkumar</title>
+<meta name="description" content="High school senior in Frisco, Texas. I’ve run a business, co-written a state bill, led teams and had a paper accepted at an AI conference.">
+<meta name="claude:search" content="Personal website of Manesh Senthilkumar, a high school senior in Frisco, Texas, open to roles in any field from summer 2027. 12,000 dots follow the cursor, spell his name and form a shape for each job and project. Covers Texas SB 203, nonprofits, sales, insurance and retail work, his detailing business, current projects, an AAMAS 2027 paper, skills, awards and contact details.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Manesh Senthilkumar">
+<meta property="og:description" content="I find what isn’t working, then build the fix. Move your cursor and see my work.">
+<meta property="og:url" content="https://maneshse.netlify.app/">
+<meta property="og:image" content="https://maneshse.netlify.app/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1711c4">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231912cf'/%3E%3Cpath d='M7 24V9l9 9 9-9v15' fill='none' stroke='%23fff' stroke-width='4' stroke-dasharray='.1 4.6' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preload" href="archivo.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Archivo;src:url(archivo.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+:root{color-scheme:dark;--blue:#1912cf;--deep:#0f0a92;--soft:#d3daff;--hot:#ffb84d;--rule:#ffffff40;--pad:max(4vw,18px)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:56px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--blue);color:#fff;font:400 18px/1.55 Archivo,"Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+h1,h2,h3,p,ol,ul{margin:0;padding:0}ol,ul{list-style:none}
+h1,h2{font-stretch:76%;font-weight:640;letter-spacing:-.016em;text-wrap:balance}
+h1{font-size:clamp(38px,4.7vw,76px);line-height:1;text-wrap:balance}
+h2{font-size:clamp(40px,4.9vw,80px);line-height:1}
+h3{font-stretch:84%;font-weight:620;font-size:clamp(25px,2.2vw,33px);line-height:1.12;transition:color .2s}
+p{text-wrap:pretty;color:var(--soft);max-width:58ch}
+.lead{color:#fff;font-size:clamp(18px,1.45vw,21px);line-height:1.5}
+a{color:inherit;text-underline-offset:.18em;text-decoration-thickness:1px}
+:focus-visible{outline:3px solid var(--hot);outline-offset:4px}
+#field{position:fixed;inset:0;width:100%;height:100%;display:block;pointer-events:none}
+main{position:relative}
+
+header{position:fixed;inset:0 0 auto;z-index:3;display:flex;justify-content:space-between;align-items:center;padding:4px var(--pad);background:#1711c4f7;font-size:17px}
+header b{font-weight:620}
+nav{display:flex;gap:clamp(14px,2.5vw,36px)}
+nav a{text-decoration:none;padding:11px 0 8px;border-bottom:3px solid transparent;white-space:nowrap}
+nav a:hover{border-color:#ffffff80}
+nav a[aria-current]{color:var(--hot);border-color:var(--hot)}
+
+#top{min-height:100svh;display:grid;grid-template-rows:minmax(260px,1fr) auto;padding:0 var(--pad) clamp(28px,5vh,56px)}
+#top .stage{margin-top:56px}
+.intro{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:22px clamp(28px,6vw,96px);align-items:end}
+.hint{color:var(--hot);margin-top:16px;font-size:16px}
+.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+button,.btn{font:inherit;font-weight:620;min-height:50px;padding:10px 22px;border:2px solid #fff;background:none;color:#fff;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;will-change:transform}
+.solid{background:#fff;color:var(--deep)}
+button:hover,.btn:hover{background:var(--hot);border-color:var(--hot);color:#000}
+
+#attack{padding:clamp(110px,15vh,170px) var(--pad) 0}
+.sim,.ctl{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:30px clamp(32px,5vw,88px);align-items:start}
+#attack p+p{margin-top:14px}
+#attack h2+p{margin-top:24px}
+.found{color:var(--hot)!important;font-weight:620;font-variant-numeric:tabular-nums}
+.heads{display:grid;grid-template-columns:repeat(4,1fr);font-size:16px;line-height:1.3;padding-bottom:12px}
+.heads b{display:block;font-weight:620;font-size:18px}.heads span{color:var(--soft)}
+#simstage{cursor:crosshair;touch-action:pan-y}
+.ctl{margin-top:26px;padding-top:24px;border-top:1px solid var(--rule)}
+fieldset{border:0;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+legend{padding:0 0 10px;font-weight:620}
+.pick{position:relative;cursor:pointer}
+.pick input{position:absolute;inset:0;opacity:0;cursor:pointer;margin:0;width:100%;height:100%}
+.pick span{display:block;padding:9px 11px;border:1px solid #ffffff8c;font-size:16px;line-height:1.3;background:var(--blue)}
+.pick input:hover+span{background:#3a34dd}
+.pick input:checked+span{background:var(--hot);border-color:var(--hot);color:#000;font-weight:620}
+.pick input:focus-visible+span{outline:3px solid #fff;outline-offset:3px}
+.amt{display:flex;align-items:center;gap:16px;margin-top:20px;font-weight:620}
+.amt input{flex:1;max-width:320px;accent-color:var(--hot);height:28px;margin:0}
+.amt output{font-variant-numeric:tabular-nums;min-width:3ch}
+.read{color:#fff;font-size:clamp(20px,1.75vw,26px);line-height:1.35;font-stretch:90%;font-weight:520;max-width:36ch}
+.read em{font-style:normal;color:var(--hot);font-variant-numeric:tabular-nums}
+.note{font-size:16px;max-width:62ch}
+
+.ch{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);gap:0 clamp(28px,5vw,88px);padding:0 var(--pad)}
+.ch.flip{grid-template-columns:minmax(0,1.12fr) minmax(0,1fr)}
+.ch .stage{position:sticky;top:0;height:100svh}
+.flip .stage{order:-1}
+.txt{padding:20svh 0 14svh;min-height:100svh}
+#research .txt{display:flex;flex-direction:column;justify-content:center;gap:24px}
+#research h3{font-size:22px;font-stretch:92%}
+#research h3+p{margin-top:4px}
+.rows{margin-top:34px}
+.rows>li{padding:26px 0 28px;border-top:1px solid var(--rule)}
+.rows>li.on h3{color:var(--hot)}
+.when{color:var(--soft);font-size:16px;margin-top:4px}
+.rows p:not(.when){margin-top:10px}
+.slot{display:none}
+.steps{margin-top:18px;border-left:2px solid #fff}
+.steps li{position:relative;padding:5px 0 5px 20px;display:grid;grid-template-columns:166px minmax(0,1fr);gap:0 14px;line-height:1.35}
+.steps li::before{content:"";position:absolute;left:-7px;top:11px;width:12px;height:12px;border-radius:50%;background:#fff}
+.steps li:last-child::before{background:var(--blue);box-shadow:inset 0 0 0 2px #fff}
+.steps time{color:var(--soft)}
+.steps [data-shape]{cursor:default}.steps [data-shape]:hover b{color:var(--hot)}
+.steps b{font-weight:560}
+.src{margin-top:16px!important}
+.links{display:flex;flex-wrap:wrap;gap:4px 22px}
+.rows .links{margin-top:12px;color:#fff}.links a:hover{color:var(--hot)}
+
+#contact{min-height:100svh;display:grid;grid-template-rows:minmax(280px,1fr) auto;padding:0 var(--pad) clamp(28px,6vh,64px)}
+.end{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:24px clamp(28px,6vw,96px);align-items:end}
+.end h2{font-size:clamp(44px,6vw,96px);line-height:.98}
+.mail{font-size:clamp(21px,2vw,28px);font-weight:520;color:#fff;overflow-wrap:anywhere;margin-top:16px;user-select:all}
+footer{position:relative;padding:16px var(--pad);display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 24px;background:var(--deep);color:var(--soft);font-size:16px}
+@media(max-width:900px){
+ header{justify-content:center;font-size:15px}header b{display:none}nav{width:100%;justify-content:space-between;gap:8px}
+ .intro,.sim,.ctl,.end{grid-template-columns:minmax(0,1fr)}
+ .heads{font-size:14px}.heads b{font-size:15px}
+ .ch,.ch.flip{display:block}
+ .ch>.stage{position:static;height:min(92vw,56svh)}
+ .list>.stage{display:none}
+ .txt,#research .txt{padding:8svh 0 4svh;min-height:0}
+ #research{display:flex!important;flex-direction:column-reverse}
+ .slot{display:block;height:min(66vw,340px);margin-bottom:14px}
+ .steps li{grid-template-columns:minmax(0,1fr)}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<canvas id="field" aria-hidden="true"></canvas>
+<header><b>Manesh Senthilkumar</b><nav aria-label="Sections"><a href="#public">Public work</a><a href="#experience">Experience</a><a href="#building">Building</a><a href="#attack">Research</a><a href="#contact">Contact</a></nav></header>
+
+<main>
+<section id="top" data-shape="name">
+  <div class="stage"></div>
+  <div class="intro">
+    <h1>I find what isn’t working, then build the fix.</h1>
+    <div>
+      <p class="lead">I’m Manesh Senthilkumar, a high school senior in Frisco, Texas. I’ve run a business, co-written a state bill, led teams and had a paper accepted at an AI conference.</p>
+      <div class="acts"><a class="btn solid mag" href="#public">See my work</a><a class="btn mag" href="#contact">Contact me</a></div>
+      <p class="hint" id="hint">Move your cursor through my name. Click to scatter it.</p>
+    </div>
+  </div>
+</section>
+
+<section id="public" class="ch list" data-nav="public">
+  <div class="txt">
+    <h2>Public work</h2>
+    <ul class="rows">
+      <li data-shape="capitol"><div class="slot"></div><h3>Texas SB 203</h3><p class="when">Co-written with State Senator José Menéndez’s office</p>
+        <p>Students at my school learned their class rank early, and some of them lost their drive and fell behind. My team at Textbooks for Tomorrow ran the statistics, and we wrote a bill to keep schools from disclosing a student’s numerical rank before 11th grade.</p>
+        <ol class="steps">
+          <li><time datetime="2024-11-12">November 12, 2024</time><b>Filed in the Senate</b></li>
+          <li><time datetime="2025-05-01">May 1, 2025</time><b>Public hearing</b></li>
+          <li data-shape="vote"><time datetime="2025-05-06">May 6, 2025</time><b>Passed committee, 8 to 3</b></li>
+          <li><time datetime="2025-05-25">May 25, 2025</time><b>Left off the Senate calendar, with no floor vote</b></li>
+        </ol>
+        <p class="src"><a href="https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&amp;Bill=SB203">Read the official history of SB 203</a></p></li>
+      <li data-shape="heart"><div class="slot"></div><h3>Revive Investments</h3><p class="when">President of operations since November 2025</p><p>A student trading fund whose proceeds go to charity. It has sent more than $6,800 to domestic violence relief organizations in North Texas. I also run Stock&#8209;A&#8209;Thon, our free week-long trading competition, which has drawn more than 1,200 students.</p></li>
+      <li data-shape="book"><div class="slot"></div><h3>Textbooks for Tomorrow</h3><p class="when">Co-president since March 2025</p><p>There are 12,000 dots on this page. Our volunteers have collected even more books than that, worth about $130,000, for underfunded regions. More than 1,100 people have helped, and partners include Dallas Book Donations, Toys4Texans, Global Education Vision in Cambodia and Ukraine, Inside Books Project in Austin, and Books to Prisoners Vancouver.</p></li>
+    </ul>
+  </div>
+  <div class="stage"></div>
+</section>
+
+<section id="experience" class="ch list flip" data-nav="experience">
+  <div class="txt">
+    <h2>Experience</h2>
+    <ul class="rows">
+      <li data-shape="car"><div class="slot"></div><h3>Bolt Detailing</h3><p class="when">Owner, January 2025 to August 2026</p><p>A mobile detailing business with more than 100 clients. When winter went quiet I studied the bookings, added bundles and targeted outreach, and bookings rose about 30% in two months. I built the website too.</p><p class="links"><a href="https://boltdetailing.com">Visit boltdetailing.com</a><a href="https://github.com/manesh1x/bolt">See the code</a></p></li>
+      <li data-shape="people"><div class="slot"></div><h3>Scope Solutions</h3><p class="when">Sales intern since September 2023</p><p>A family-owned staffing firm. I shortlist candidates for tech roles and send them to client HR teams, and I help with outreach by email and phone. I also built the firm’s website.</p><p class="links"><a href="https://scopesllc.com">Visit scopesllc.com</a><a href="https://github.com/manesh1x/scope">See the code</a></p></li>
+      <li data-shape="house"><div class="slot"></div><h3>Farmers Insurance</h3><p class="when">Intern at a Prosper agency, summer 2026</p><p>I helped resolve more than 50 customer issues, from pricing questions to policy changes. I also cleaned up more than 150 customer profiles, which saves the agents over 3 hours a week.</p></li>
+      <li data-shape="bag"><div class="slot"></div><h3>Target</h3><p class="when">Guest advocate, fall 2026</p><p>I ran the register and handled returns, picked and delivered online orders, and helped guests in a busy store.</p></li>
+      <li data-shape="king"><div class="slot"></div><h3>Math and chess tutor</h3><p class="when">Since July 2023</p><p>Three regular students. One was stuck on multi-step algebra, so we switched to smaller checkpoints and more visuals. Quiz scores went from about 70% to 88%.</p></li>
+    </ul>
+  </div>
+  <div class="stage"></div>
+</section>
+
+<section id="building" class="ch list" data-nav="building">
+  <div class="txt">
+    <h2>What I’m building</h2>
+    <ul class="rows">
+      <li data-shape="cube"><div class="slot"></div><h3>A startup, in stealth</h3><p class="when">Now</p><p>AI agents, with a few friends. That’s all we’re saying for now.</p></li>
+      <li data-shape="towers"><div class="slot"></div><h3>Rhodan Capital</h3><p class="when">Managing partner since September 2026</p><p>I lead technical operations and a 10-person student team building valuation and M&amp;A risk software.</p></li>
+      <li data-shape="bust"><div class="slot"></div><h3>Amara</h3><p class="when">2026</p><p>An augmented reality companion for people with dementia. When they don’t recognize a family member, it shows the name and the relationship. It was one of seven final prize winners in a national pitch challenge.</p></li>
+      <li data-shape="coins"><div class="slot"></div><h3>Project Compound</h3><p class="when">2026</p><p>A site that teaches money by doing. It has 15 short lessons, calculators, videos, and Vault AI, a mentor that answers questions as you go.</p><p class="links"><a href="https://projectcompound.org">Visit projectcompound.org</a></p></li>
+      <li data-shape="chart"><div class="slot"></div><h3>Recession risk model</h3><p class="when">Part of my trading project, since August 2023</p><p>A Python machine learning model that reads CPI, unemployment and consumer spending. I weigh its forecast against the week’s news before I change a position.</p></li>
+      <li data-shape="ballot"><div class="slot"></div><h3>TurnOut</h3><p class="when">Co-founder</p><p>An AI platform that lets HOA residents weigh in on community decisions, designed to grow into city-wide civic engagement.</p></li>
+      <li data-shape="curl"><div class="slot"></div><h3>VeloCurl</h3><p class="when">Co-founder</p><p>A spray that cuts air-drying time for curly hair roughly in half and keeps the curl pattern. Top 40 of about 600 at the A&amp;M IDEAS Challenge.</p></li>
+    </ul>
+  </div>
+  <div class="stage"></div>
+</section>
+
+<section id="attack" data-shape="sim" data-nav="research">
+  <div class="sim">
+    <div>
+      <h2 id="n">14 of these 100 people don’t exist.</h2>
+      <p class="lead">A lottery just picked them to speak for a whole city. It followed every rule. Someone had slipped fake people into the pool.</p>
+      <p class="found" id="found" aria-live="polite">Sweep your cursor over the panel to check people.</p>
+      <div class="acts"><button class="solid mag" id="show" type="button" aria-pressed="false">Show the fakes</button><button class="mag" id="again" type="button">Draw again</button></div>
+    </div>
+    <div>
+      <div class="heads" id="heads" aria-hidden="true"></div>
+      <div class="stage" id="simstage" role="img" aria-label="Four age groups, each with panel seats above and its pool of volunteers below."></div>
+    </div>
+  </div>
+  <div class="ctl">
+    <div>
+      <fieldset id="where"><legend>Hide the fakes in</legend></fieldset>
+      <div class="amt"><label for="amt">Number of fakes</label><input id="amt" type="range" min="0" max="200" step="10" value="100"><output id="amtv" for="amt">100</output></div>
+    </div>
+    <div>
+      <p class="read" id="read" aria-live="polite">Fakes are <em>5%</em> of the pool and hold <em>14%</em> of the seats. This attack averages <em>13.8 seats</em> a draw.</p>
+      <p class="note">Move the same fakes to a bigger group and watch the average drop. Quotas protect scarce groups, and they also tell an attacker where to hide. This is a simplified model with an invented pool, not the results in the paper.</p>
+    </div>
+  </div>
+</section>
+
+<section id="research" class="ch" data-shape="subs" data-nav="research">
+  <div class="txt">
+    <h2>I wrote the paper on that attack</h2>
+    <p class="lead">“False-Name Selection under Representation Quotas” was accepted to the Proceedings of AAMAS 2027, the International Conference on Autonomous Agents and Multiagent Systems. I’m first author, with an MIT mentor.</p>
+    <p>Each dot in this field is one of the 3,245 papers submitted. The 504 that stand up were accepted. The orange one is mine.</p>
+    <div><h3>What I did</h3><p>I wrote and ran the selection algorithms and the attack simulations, tested them on 2020 CES survey data, and checked the proofs.</p></div>
+    <div><h3>What we found</h3><p>No selection rule protects against both types of attacker we studied. Any rule that guarantees every volunteer a minimum chance also guarantees seats to someone who floods the pool.</p></div>
+  </div>
+  <div class="stage"></div>
+</section>
+
+<section id="skills" class="ch list flip">
+  <div class="txt">
+    <h2>What I can do for you</h2>
+    <ul class="rows">
+      <li data-shape="ball"><div class="slot"></div><h3>Lead a team</h3><p>I captain my varsity football team, run a 10-person team at Rhodan Capital, and interviewed and selected 100 members for my business club.</p></li>
+      <li data-shape="w100"><div class="slot"></div><h3>Look after customers</h3><p>More than 100 detailing clients, more than 50 customer issues at Farmers, and a register at Target. I’m used to fixing problems with the person in front of me.</p></li>
+      <li data-shape="bubble"><div class="slot"></div><h3>Explain and present</h3><p>I’ve presented to judges at a national final and to a client in a meeting, and I teach math one on one.</p></li>
+      <li data-shape="wsum"><div class="slot"></div><h3>Work with numbers</h3><p>I build projections in Excel and Python, recalculate them myself and test the edge cases.</p></li>
+      <li data-shape="w300"><div class="slot"></div><h3>Get the word out</h3><p>I scripted videos for my detailing business, tested formats on engagement, and passed 300,000 views.</p></li>
+      <li data-shape="w30"><div class="slot"></div><h3>Save time with AI</h3><p>Claude drafts practice for my tutoring students and I check every solution. Prep takes about 30% less time.</p></li>
+    </ul>
+  </div>
+  <div class="stage"></div>
+</section>
+
+<section id="awards" class="ch list">
+  <div class="txt">
+    <h2>Awards and school</h2>
+    <ul class="rows">
+      <li data-shape="posts"><div class="slot"></div><h3>First of 210 at nationals</h3><p class="when">Business Professionals of America, team captain</p><p>We won Financial Portfolio Management in 2026, and in 2025 too, first of 205. I’m now co-president of my chapter and interviewed and selected its 100 members.</p></li>
+      <li data-shape="bank"><div class="slot"></div><h3>A $544K plan for a 150-year-old bank</h3><p class="when">DECA Finance Operations Research, 2025 to 2026</p><p>I led the financial model for a community plan with a projected $1.8M return, then stress-tested it and presented a range instead of one number. We were one of 9 Texas finalists from more than 3,000.</p></li>
+      <li data-shape="star"><div class="slot"></div><h3>Texas Boys State</h3><p>County and state voting delegate, and nominee for Associate Justice of the Supreme Court.</p></li>
+      <li data-shape="posts28"><div class="slot"></div><h3>SMU Subiendo Leadership Program</h3><p>One of 28 selected. Competed in a Boston Consulting Group case study.</p></li>
+      <li data-shape="y27"><div class="slot"></div><h3>Liberty High School, class of 2027</h3><p>National Merit Commended Scholar, AP Scholar with Distinction, varsity football captain. Courses include Computer Science 3 Advanced, AP Computer Science A, AP Calculus BC and AP Statistics.</p></li>
+    </ul>
+  </div>
+  <div class="stage"></div>
+</section>
+
+<section id="contact" data-shape="hi" data-nav="contact">
+  <div class="stage"></div>
+  <div class="end">
+    <h2>Give me a problem you’re stuck on.</h2>
+    <div>
+      <p class="lead">Pick one task and I’ll build a small sample, so you can judge the work first. I’m open to roles in any field, starting summer 2027.</p>
+      <p class="mail" id="mail">maneshsbiz@gmail.com</p>
+      <div class="acts"><button class="solid mag" id="copy" type="button">Copy email address</button><a class="btn mag" href="https://github.com/manesh1x">GitHub</a><a class="btn mag" href="https://www.linkedin.com/in/maneshse">LinkedIn</a></div>
+    </div>
+  </div>
+</section>
+</main>
+<footer><span>Manesh Senthilkumar, Frisco, Texas</span><span class="links"><a href="https://github.com/manesh1x">GitHub</a><a href="https://www.linkedin.com/in/maneshse">LinkedIn</a><a href="#top">Back to top</a></span></footer>
+<script src="field.js"></script>
+</body>
+</html>
