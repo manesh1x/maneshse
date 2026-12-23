@@ -41,7 +41,7 @@ nav a{text-decoration:none;padding:11px 0 8px;border-bottom:3px solid transparen
 nav a:hover{border-color:#ffffff80}
 nav a[aria-current]{color:var(--hot);border-color:var(--hot)}
 
-#top{min-height:100svh;display:grid;grid-template-rows:minmax(260px,1fr) auto;padding:0 var(--pad) clamp(28px,5vh,56px)}
+#top{min-height:100svh;display:grid;grid-template-rows:minmax(260px,1fr) auto;padding:0 var(--pad) 92px}
 #top .stage{margin-top:56px}
 .intro{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:22px clamp(28px,6vw,96px);align-items:end}
 .hint{color:var(--hot);margin-top:16px;font-size:16px}
@@ -99,11 +99,11 @@ legend{padding:0 0 10px;font-weight:620}
 .links{display:flex;flex-wrap:wrap;gap:4px 22px}
 .rows .links{margin-top:12px;color:#fff}.links a:hover{color:var(--hot)}
 
-#contact{min-height:100svh;display:grid;grid-template-rows:minmax(280px,1fr) auto;padding:0 var(--pad) clamp(28px,6vh,64px)}
+#contact{min-height:100svh;display:grid;grid-template-rows:minmax(280px,1fr) auto;padding:0 var(--pad) 92px}
 .end{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:24px clamp(28px,6vw,96px);align-items:end}
 .end h2{font-size:clamp(44px,6vw,96px);line-height:.98}
 .mail{font-size:clamp(21px,2vw,28px);font-weight:520;color:#fff;overflow-wrap:anywhere;margin-top:16px;user-select:all}
-footer{position:relative;padding:16px var(--pad);display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 24px;background:var(--deep);color:var(--soft);font-size:16px}
+footer{position:relative;padding:22px var(--pad);display:flex;flex-wrap:wrap;gap:6px 44px;background:var(--deep);color:var(--soft);font-size:16px}
 @media(max-width:900px){
  header{justify-content:center;font-size:15px}header b{display:none}nav{width:100%;justify-content:space-between;gap:8px}
  .intro,.sim,.ctl,.end{grid-template-columns:minmax(0,1fr)}
@@ -115,6 +115,7 @@ footer{position:relative;padding:16px var(--pad);display:flex;flex-wrap:wrap;jus
  #research{display:flex!important;flex-direction:column-reverse}
  .slot{display:block;height:min(66vw,340px);margin-bottom:14px}
  .steps li{grid-template-columns:minmax(0,1fr)}
+ footer{padding-bottom:84px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style>
